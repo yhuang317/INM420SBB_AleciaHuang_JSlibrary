@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Your Next Escape</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Glide.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.theme.min.css" />
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Lightbox2 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css" />
+
+    <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="container nav">
+            <a href="#home" class="brand">Wanderly</a>
+            <nav>
+                <ul class="nav-links">
+                     <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#map-section">Map</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#plans">Plans</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-primary" href="#plans">Book a Demo Trip</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy" data-aos="fade-up">
+                    <span class="badge">Travel smarter, not harder</span>
+                    <h1>Find your next weekend escape in minutes.</h1>
+                    <p>
+                        A clean, mobile-first travel landing page inspired by modern booking sites. Browse destinations, preview highlights, explore an interactive map, and compare seasonal travel value at a glance.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#destinations" class="btn btn-primary">Explore destinations</a>
+                        <a href="#gallery" class="btn btn-secondary">View gallery</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <strong>24+</strong>
+                            <span>Curated escapes</span>
+                        </div>
+                        <div class="stat-card">
+                            <strong>4.8/5</strong>
+                            <span>Guest rating</span>
+                        </div>
+                        <div class="stat-card">
+                            <strong>48h</strong>
+                            <span>Quick booking flow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-panel" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="glide" aria-label="Featured travel destinations carousel">
+                        <div class="glide__track" data-glide-el="track">
+                            <ul class="glide__slides">
+                                <li class="glide__slide">
+                                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Ocean beach destination" />
+                                    <div class="slide-overlay">
+                                        <h3>Tulum, Mexico</h3>
+                                        <p>Beach mornings, boutique stays, and laid-back coastal dining.</p>
+                                    </div>
+                                </li>
+                                <li class="glide__slide">
+                                    <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80" alt="Mountain lake destination" />
+                                    <div class="slide-overlay">
+                                        <h3>Banff, Canada</h3>
+                                        <p>Scenic alpine views, hiking trails, and unforgettable lake colours.</p>
+                                    </div>
+                                </li>
+                                <li class="glide__slide">
+                                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="European city destination" />
+                                    <div class="slide-overlay">
+                                        <h3>Lisbon, Portugal</h3>
+                                        <p>Historic streets, pastel sunsets, and easy city exploration.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="glide__arrows" data-glide-el="controls">
+                            <button class="glide__arrow glide__arrow--left" data-glide-dir="<">◀</button>
+                            <button class="glide__arrow glide__arrow--right" data-glide-dir=">">▶</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="destinations">
+            <div class="container">
+                <span class="badge" data-aos="fade-up">Featured picks</span>
+                <h2 class="section-title" data-aos="fade-up">Trending getaways</h2>
+                
+                <div class="trip-grid">
+                    <article class="trip-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80" alt="Beach resort in Tulum" />
+                        <div class="trip-card-content">
+                            <h3>Tulum Retreat</h3>
+                            <p>Private rooftop, eco-luxury stay, and a five-minute walk to the beach.</p>
+                            <div class="trip-meta">
+                                <span>From $219/night</span>
+                                <span>4.9 ★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="trip-card" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80" alt="Mountain cabin in Banff" />
+                        <div class="trip-card-content">
+                            <h3>Banff Cabin Stay</h3>
+                            <p>Warm wood interiors, trail access, and lake views made for weekends away.</p>
+                            <div class="trip-meta">
+                                <span>From $245/night</span>
+                                <span>4.8 ★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="trip-card" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=80" alt="Lisbon street view" />
+                        <div class="trip-card-content">
+                            <h3>Lisbon City Break</h3>
+                            <p>Walkable neighbourhood, design-forward rooms, and easy transit access.</p>
+                            <div class="trip-meta">
+                                <span>From $189/night</span>
+                                <span>4.7 ★</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="map-section">
+            <div class="container feature-layout">
+                <div>
+                    <span class="badge" data-aos="fade-up">Interactive planning</span>
+                    <h2 class="section-title" data-aos="fade-up">Explore destinations on the map</h2>
+                    <div id="map" data-aos="zoom-in-up"></div>
+                </div>
+
+                <div>
+                    <div class="info-card" data-aos="fade-left">
+                        <h3>Plan with confidence</h3>
+                        <p>
+                        Explore destinations with clear insights, curated highlights, and interactive tools that help you make faster travel decisions.
+                    </div>
+                    <div class="info-card info-spacing" data-aos="fade-left" data-aos-delay="100">
+                        <h3>Discover your travel style</h3>
+                        <p>
+                        Whether you’re looking for adventure, relaxation, or a quick escape, find options tailored to how you like to travel.
+                    </div>
+                    <div class="chart-wrap info-spacing" data-aos="fade-left" data-aos-delay="200">
+                        <h3 class="chart-title">Average trip value by month</h3>
+                        <p class="chart-copy">
+                        A lightweight chart helps visualize when travel feels most affordable.
+                        </p>
+                        <canvas id="travelChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="container">
+                <span class="badge" data-aos="fade-up">Photo gallery</span>
+                <h2 class="section-title" data-aos="fade-up">Tap any photo for a larger preview</h2>
+
+                <div class="gallery-grid">
+                    <a href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80" data-lightbox="travel-set" data-title="Tulum coastline" class="gallery-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Tulum coastline" />
+                        <div class="gallery-label">Tulum Coast</div>
+                    </a>
+
+                    <a href="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1400&q=80" data-lightbox="travel-set" data-title="Banff cabin view" class="gallery-card" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80" alt="Banff cabin" />
+                        <div class="gallery-label">Banff Stay</div>
+                    </a>
+
+                    <a href="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1400&q=80" data-lightbox="travel-set" data-title="Lisbon city streets" class="gallery-card" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=80" alt="Lisbon streets" />
+                        <div class="gallery-label">Lisbon Streets</div>
+                    </a>
+
+                    <a href="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1400&q=80" data-lightbox="travel-set" data-title="Mountain lake in Banff" class="gallery-card" data-aos="fade-up" data-aos-delay="300">
+                        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=80" alt="Mountain lake" />
+                        <div class="gallery-label">Lake View</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="plans">
+            <div class="container">
+                <span class="badge" data-aos="fade-up">Simple pricing ideas</span>
+                <h2 class="section-title" data-aos="fade-up">Choose a travel style</h2>
+
+                <div class="plan-grid">
+                    <article class="plan-card" data-aos="fade-up">
+                        <h3>Quick Escape</h3>
+                        <p>Perfect for a 2-day city break or nearby nature trip.</p>
+                        <ul>
+                            <li>2 nights accommodation</li>
+                            <li>Curated local guide</li>
+                            <li>Flexible date options</li>
+                        </ul>
+                    </article>
+
+                    <article class="plan-card" data-aos="fade-up" data-aos-delay="100">
+                        <h3>Adventure Weekend</h3>
+                        <p>Designed for travellers who want scenery, movement, and memorable views.</p>
+                        <ul>
+                            <li>3 nights accommodation</li>
+                            <li>Activity recommendations</li>
+                            <li>Small group itinerary</li>
+                        </ul>
+                    </article>
+
+                    <article class="plan-card" data-aos="fade-up" data-aos-delay="200">
+                        <h3>Relax & Recharge</h3>
+                        <p>A slower-paced plan with boutique stays and comfort-first experiences.</p>
+                        <ul>
+                            <li>Premium stay selection</li>
+                            <li>Breakfast included</li>
+                            <li>Late checkout request</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <div class="cta-box" data-aos="zoom-in-up">
+                    <h2 class="section-title cta-title">Ready for your next getaway?</h2>
+                    <p>
+                        Discover destinations, plan your trip, and start your next adventure with confidence.
+                    </p>
+                    <a href="#home" class="btn btn-secondary">Explore destinations</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <p class="brand footer-brand">Wanderly</p>
+                <p>
+                A sample travel homepage using multiple third-party JavaScript libraries and a mobile-first responsive layout.
+                </p>
+            </div>
+            <div>
+                <p class="footer-heading">Libraries used</p>
+                <ul>
+                    <li>Glide.js</li>
+                    <li>AOS</li>
+                    <li>Leaflet</li>
+                    <li>Chart.js</li>
+                    <li>Lightbox2</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Glide.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Leaflet -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- jQuery + Lightbox2 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox.min.js"></script>
+
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>
